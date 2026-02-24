@@ -4,6 +4,6 @@
 > * hex-base
 > * hex-lid
 > * hex-ring
-* [small LiPo battery 3,7 V](https://botland.com.pl/275-akumulatory-li-pol-1s-37v) | ~ 20 PLN
-* QT-PY
+* [LiPo battery LP60 1730 3,7 V 17X31 mm](https://botland.com.pl/akumulatory-li-pol-1s-37v/15598-akumulator-li-pol-akyga-250mah-1s-37v-zlacze-jst-bec-gniazdo-30x17x6mm-5904422324117.html) | ~ 15,90 PLN
+* [QT-PY / Xiao ESP-32 C3]()
 * programmable LED strip wrapped inside the hex-ring
